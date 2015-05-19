@@ -1,4 +1,4 @@
-##PROJECT DOCUMENTATION:
+##PROJECT DOCUMENTATION
 
 **Overview**
 
@@ -8,15 +8,16 @@ Currently, the CCD camera in the 32" dome uses Princeton Instruments' WinView32 
 
 To create a a simple Linux image acqusition application for the PI 2048F CCD camera.
 
-**Objectives:**
+**Objectives**
+
 * full frame CCD readout
 * capability to save data as .fits image with proper header
 * options for setting ADC and exposure parameters (exposure time, binning, gain, readout freq.)
 * command line interface
 
-##REFERENCES:
+##REFERENCES
 
-*****Useful Links
+**Useful Links***
 
 Platform Independent Programming For PI Cameras, Manual:
 
