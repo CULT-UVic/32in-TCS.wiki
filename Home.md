@@ -4,6 +4,8 @@
 
 Currently, the CCD camera in the 32" dome uses Princeton Instruments' WinView32 for collection of image data. This software has a number of limitations, and it prevents us from efficiently automate the data collection process, so that, a simple, versatile image collection software is needed. Using the API provided by PI, we are intended to create such program/software. First, this is to be implemented as a command line program, but eventually it is intended to be a full scale image acqusition package with a GUI.
 
+Currently, the efforts are focused on getting the basic, command line, package running first.
+
 **Goal**
 
 To create a a simple Linux image acqusition application for the PI 2048F CCD camera.
@@ -17,7 +19,7 @@ To create a a simple Linux image acqusition application for the PI 2048F CCD cam
 
 ##REFERENCES
 
-**Useful Links***
+**Useful Links**
 
 Platform Independent Programming For PI Cameras, Manual:
 
