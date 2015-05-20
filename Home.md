@@ -17,14 +17,24 @@ To create a a simple Linux image acqusition application for the PI 2048F CCD cam
 * options for setting ADC and exposure parameters (exposure time, binning, gain, readout freq.)
 * command line interface
 
+**A note on PVCAM, by PI [1]**
+
+The Software Developer's Kit (SDK) is designed for those who wish to develop their own custom software for all Roper Scientific camera systems. PPK consists of the necessary drivers to enable the software to run on either Windows and LINUX . Also included is a sample program with complete source code, documentation, applications notes, technical support. The heart of the SDK is the PVCAM library; the function calls enable one to access virtually every aspect of the camera operation, as well as acquire images into a buffer. PVCAM provides a virtual interface to all cameras, so that the actual complexities of controlling the camera are masked. Additionally, PVCAM allows the developer to work across multiple platforms with minimal modification to source code.
+
+PPK will be of particular use to software developers who wish to integrate a Roper Scientific cooled CCD camera into a larger system, especially if software has already been written for that system. PPK will also benefit those who wish to control the camera along with several other instruments as part of an experimental setup.
+
 ##REFERENCES
 
 **Useful Links**
 
-Platform Independent Programming For PI Cameras, Manual:
+[1] Platform Independent Programming For PI Cameras, Manual:
 
 [ftp://ftp.piacton.com/public/Manuals/Princeton%20Instruments/PVCAM%202.7%20Software%20User%20Manual.pdf]
 
-Example C functions:
+PVCAM Dowload (.exe):
+
+http://www.princetoninstruments.com/products/software/
+
+[2] Example C functions:
 
 [ftp://ftp.piacton.com/public/Software/Examples/PVCAM/]
