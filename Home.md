@@ -2,10 +2,9 @@
 
 **Glossary of Key Terms**
 
-*API Application Programming Interface
-*GUI Graphical User Interface
-*PI Princeton Instruments
-
+* API Application Programming Interface
+* GUI Graphical User Interface
+* PI Princeton Instruments
 
 **Overview**
 
