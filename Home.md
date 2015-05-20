@@ -48,3 +48,19 @@ http://www.princetoninstruments.com/products/software/
 [4] Example C functions:
 
 [ftp://ftp.piacton.com/public/Software/Examples/PVCAM/]
+
+[5] PVCAM by Photometrics:
+
+ftp://ftp.princetoninstruments.com/public/Manuals/Princeton%20Instruments/WinView%202.6%20Imaging%20Software%20User%20Manual.pdf
+
+[6] PVCAM by Roper Scientific - says that 64bit app is available, but where?:
+
+http://www.roperscientific.de/pvcam.html
+
+[7] 32 and 64 bit legacy downloader for PVCAM
+
+http://www.qimaging.com/support/downloads/legacy-PVCAM.php
+
+[8] PVCAM release notes for [7]
+
+http://www.qimaging.com/support/softwarereleases/031714-pvcam-installer.php
