@@ -76,3 +76,7 @@ http://www.qimaging.com/support/softwarereleases/031714-pvcam-installer.php
 [9] PVCAM overveiw
 
 http://www.photometrics.com/support/downloads/pvcam.php
+
+[9] PVCAM Lixux drivers?
+
+https://github.com/delmic/pvcam-pilk/tree/master/usb
