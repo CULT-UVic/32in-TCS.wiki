@@ -21,11 +21,19 @@ To create a a simple Linux image acqusition application for the PI 2048F CCD cam
 * options for setting ADC and exposure parameters (exposure time, binning, gain, readout freq.)
 * command line interface
 
-**Overveiw of PVCAM [3]**
+**Overveiw of PVCAM**
+
+First source [3]:
 
 The Software Developer's Kit (SDK) is designed for those who wish to develop their own custom software for all Roper Scientific camera systems. PPK consists of the necessary drivers to enable the software to run on either Windows and LINUX . Also included is a sample program with complete source code, documentation, applications notes, technical support. The heart of the SDK is the PVCAM library; the function calls enable one to access virtually every aspect of the camera operation, as well as acquire images into a buffer. PVCAM provides a virtual interface to all cameras, so that the actual complexities of controlling the camera are masked. Additionally, PVCAM allows the developer to work across multiple platforms with minimal modification to source code.
 
 PPK will be of particular use to software developers who wish to integrate a Roper Scientific cooled CCD camera into a larger system, especially if software has already been written for that system. PPK will also benefit those who wish to control the camera along with several other instruments as part of an experimental setup.
+
+Another one [4]:
+
+The exclusive PVCAM application programming interface for high-performance digital cameras is a set of software library routines that implements a camera's operations in a hardware-independent, platform-independent ("virtual") suite of function calls. Once an application has been written to control one PVCAM-enabled camera, every Photometrics PVCAM-enabled camera is then compatible with the application. The transparent PVCAM interface supports a wide variety of popular third-party imaging packages. All Photometrics cameras are PVCAM-enabled.
+
+Interface features include multiple-port access for PVCAM-enabled cameras; circular buffers and event streaming that improve high-frame-rate performance; and a powerful Software Developers' Kit that helps expert users efficiently access and utilize PVCAM's full range of capabilities.
 
 Note: On my 64bit Windows Laptop, the package failed to instrall with the message: "Internal Error 2753. PIGigE.exe". Maybe because it is a 32 bit application? PI seems to have a 64 bit one as welll, PICAM [3], but that fails to install (lack of C++ library) too.
 
@@ -64,3 +72,7 @@ http://www.qimaging.com/support/downloads/legacy-PVCAM.php
 [8] PVCAM release notes for [7]
 
 http://www.qimaging.com/support/softwarereleases/031714-pvcam-installer.php
+
+[9] PVCAM overveiw
+
+http://www.photometrics.com/support/downloads/pvcam.php
